@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | Task Calendar</title>
+    <link rel="stylesheet" href="../../styles/global.css" />
+    <link rel="stylesheet" href="../../styles/components.css" />
+    <script type="module" src="../../scripts/theme.js"></script>
+  </head>
+  <body class="auth-page">
+    <main class="card auth-card">
+      <header class="auth-hero">
+        <span class="auth-hero__badge">Task Calendar</span>
+        <h1 class="auth-hero__title">Task Calendar</h1>
+        <p class="auth-hero__tagline">Organize suas tarefas com clareza e foco.</p>
+      </header>
+
+      <div class="auth-card__body">
+        <section id="login-panel" class="auth-panel">
+          <form id="login-form" class="auth-form form" novalidate>
+            <h2 class="auth-panel__title">Entrar</h2>
+            <div id="login-alert" class="alert alert--error" role="alert" hidden></div>
+            <div class="field">
+              <label for="login-email">Email</label>
+              <input class="input" id="login-email" name="email" type="email" autocomplete="email" required />
+              <span id="login-email-error" class="field__error" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="login-password">Senha</label>
+              <input class="input" id="login-password" name="password" type="password" autocomplete="current-password" required />
+              <span id="login-password-error" class="field__error" aria-live="polite"></span>
+            </div>
+            <button class="button" type="submit">Entrar</button>
+            <p class="auth-form__footer">
+              <span>Não tem conta?</span>
+              <button type="button" class="text-link" id="show-register">Criar conta</button>
+            </p>
+          </form>
+        </section>
+
+        <section id="register-panel" class="auth-panel" hidden>
+          <form id="register-form" class="auth-form form" novalidate>
+            <h2 class="auth-panel__title">Criar conta</h2>
+            <div id="register-alert" class="alert alert--error" role="alert" hidden></div>
+            <div class="field">
+              <label for="register-name">Nome</label>
+              <input class="input" id="register-name" name="name" type="text" autocomplete="name" required />
+              <span id="register-name-error" class="field__error" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="register-email">Email</label>
+              <input class="input" id="register-email" name="email" type="email" autocomplete="email" required />
+              <span id="register-email-error" class="field__error" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="register-password">Senha</label>
+              <input class="input" id="register-password" name="password" type="password" autocomplete="new-password" required />
+              <span id="register-password-error" class="field__error" aria-live="polite"></span>
+            </div>
+            <button class="button" type="submit">Cadastrar</button>
+            <p class="auth-form__footer">
+              <span>Já possui conta?</span>
+              <button type="button" class="text-link" id="show-login">Voltar ao login</button>
+            </p>
+          </form>
+        </section>
+
+        <p class="auth-form__footer" style="margin-top: var(--space-3);">
+          <button type="button" class="text-link" id="theme-toggle-login">Alternar tema</button>
+        </p>
+      </div>
+    </main>
+
+    <script type="module" src="../../scripts/auth.js"></script>
+  </body>
+</html>

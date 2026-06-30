@@ -1,0 +1,99 @@
+/* Tipografia — apenas 3 famílias (aprovado pelo pipeline de agentes):
+   1. Nunito     → títulos e marca
+   2. DM Sans    → corpo e UI
+   3. JetBrains Mono → datas, badges, detalhes técnicos */
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  --color-primary: #113ccf;
+  --color-primary-strong: #0c2da3;
+  --color-primary-soft: #dce6ff;
+  --color-accent: #3b82f6;
+  --color-success: #059669;
+  --color-success-soft: #d1fae5;
+  --color-danger: #dc2626;
+  --color-danger-soft: #fee2e2;
+  --color-warning: #d97706;
+  --color-warning-soft: #fef3c7;
+  --color-info: #0284c7;
+  --color-info-soft: #e0f2fe;
+
+  --color-background: #ffffff;
+  --color-surface: #f0f5ff;
+  --color-surface-raised: #ffffff;
+  --color-border: #c7d7f5;
+  --color-border-strong: #93b0eb;
+  --color-text: #0b1f52;
+  --color-text-muted: #3d5080;
+  --color-text-subtle: #5c6f9e;
+
+  --color-focus-ring: rgba(17, 60, 207, 0.28);
+  --color-topbar: rgba(255, 255, 255, 0.9);
+  --gradient-hero: linear-gradient(135deg, #113ccf 0%, #2563eb 45%, #60a5fa 100%);
+  --gradient-page: linear-gradient(180deg, rgba(220, 230, 255, 0.95) 0%, rgba(240, 245, 255, 0.4) 280px, var(--color-surface) 520px);
+  --shadow-sm: 0 1px 3px rgba(17, 60, 207, 0.08);
+  --shadow-md: 0 16px 40px rgba(17, 60, 207, 0.14);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-primary: #4da3ff;
+  --color-primary-strong: #7cbcff;
+  --color-primary-soft: #1a2942;
+  --color-accent: #007acc;
+  --color-success: #3dd68c;
+  --color-success-soft: #14352a;
+  --color-danger: #f87171;
+  --color-danger-soft: #3f1d1d;
+  --color-warning: #fbbf24;
+  --color-warning-soft: #3b2f14;
+  --color-info: #38bdf8;
+  --color-info-soft: #122638;
+
+  --color-background: #1e1e1e;
+  --color-surface: #181818;
+  --color-surface-raised: #252526;
+  --color-border: #3c3c3c;
+  --color-border-strong: #4e4e4e;
+  --color-text: #d4d4d4;
+  --color-text-muted: #a6a6a6;
+  --color-text-subtle: #858585;
+
+  --color-focus-ring: rgba(77, 163, 255, 0.35);
+  --color-topbar: rgba(30, 30, 30, 0.94);
+  --gradient-hero: linear-gradient(135deg, #1e1e1e 0%, #252526 50%, #2d2d30 100%);
+  --gradient-page: linear-gradient(180deg, rgba(37, 37, 38, 0.98) 0%, var(--color-surface) 320px);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.45);
+  --shadow-md: 0 16px 40px rgba(0, 0, 0, 0.55);
+}
+
+:root {
+  --font-display: "Nunito", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.5rem;
+  --font-size-2xl: 2rem;
+  --line-height-tight: 1.25;
+  --line-height-base: 1.55;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 32px;
+  --space-6: 48px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --container: 1120px;
+  --transition-fast: 160ms ease;
+  --transition-base: 220ms ease;
+}

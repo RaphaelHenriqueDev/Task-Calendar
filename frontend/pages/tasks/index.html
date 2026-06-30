@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tarefas | Task Calendar</title>
+    <link rel="stylesheet" href="../../styles/global.css" />
+    <link rel="stylesheet" href="../../styles/components.css" />
+    <script type="module" src="../../scripts/theme.js"></script>
+  </head>
+  <body class="app-shell">
+    <div id="navbar-root"></div>
+
+    <main class="container page-main">
+      <header class="page-header">
+        <h1 class="page-title">Tarefas</h1>
+        <p class="page-subtitle">Crie, edite, filtre e conclua suas tarefas em um so lugar.</p>
+      </header>
+
+      <div class="toolbar">
+        <div class="segmented" role="tablist" aria-label="Filtro de status">
+          <button type="button" class="segmented__button is-active" data-filter="all">Todas</button>
+          <button type="button" class="segmented__button" data-filter="pending">Pendentes</button>
+          <button type="button" class="segmented__button" data-filter="done">Concluidas</button>
+        </div>
+        <button type="button" class="button" id="create-task-button">Nova tarefa</button>
+      </div>
+
+      <div id="loading-state" class="skeleton" aria-live="polite"></div>
+      <div id="error-state" class="alert alert--error" role="alert" hidden></div>
+      <div id="content-state" hidden>
+        <div id="tasks-root"></div>
+      </div>
+    </main>
+
+    <div class="modal" id="task-modal" aria-hidden="true" role="dialog" aria-labelledby="task-modal-title">
+      <div class="modal__panel">
+        <header class="modal__header">
+          <h2 class="modal__title" id="task-modal-title">Nova tarefa</h2>
+          <button type="button" class="button button--ghost button--sm" data-close-modal aria-label="Fechar modal">Fechar</button>
+        </header>
+        <form id="task-form" class="modal__body form">
+          <div class="field">
+            <label for="task-title">Titulo</label>
+            <input class="input" id="task-title" name="title" type="text" required />
+            <span id="task-title-error" class="field__error" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="task-description">Descricao</label>
+            <textarea class="textarea" id="task-description" name="description" rows="4"></textarea>
+          </div>
+          <div class="field">
+            <label for="task-status">Status</label>
+            <select class="select" id="task-status" name="status">
+              <option value="pending">Pendente</option>
+              <option value="done">Concluida</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="task-due-date">Data prevista</label>
+            <input class="input" id="task-due-date" name="dueDate" type="date" />
+          </div>
+          <footer class="modal__footer">
+            <button type="button" class="button button--danger button--sm" id="delete-task-button" hidden>Excluir</button>
+            <button type="submit" class="button">Salvar</button>
+          </footer>
+        </form>
+      </div>
+    </div>
+
+    <script type="module" src="../../scripts/tasks.js"></script>
+  </body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home | Task Calendar</title>
+    <link rel="stylesheet" href="../../styles/global.css" />
+    <link rel="stylesheet" href="../../styles/components.css" />
+    <script type="module" src="../../scripts/theme.js"></script>
+  </head>
+  <body class="app-shell">
+    <div id="navbar-root"></div>
+
+    <main class="container page-main">
+      <header class="page-header">
+        <h1 class="page-title">Visão geral</h1>
+        <p class="page-subtitle">Acompanhe suas tarefas recentes e acesse rapidamente as áreas principais.</p>
+      </header>
+
+      <div id="loading-state" class="skeleton" aria-live="polite"></div>
+      <div id="error-state" class="alert alert--error" role="alert" hidden></div>
+
+      <div id="content-state" hidden>
+        <section class="section">
+          <div class="section-header">
+            <h2 class="section-title">Resumo</h2>
+            <a class="button button--secondary" href="/pages/tasks/index.html">Nova tarefa</a>
+          </div>
+          <div id="metrics-root" class="metric-grid"></div>
+        </section>
+
+        <section class="section">
+          <div class="section-header">
+            <h2 class="section-title">Tarefas recentes</h2>
+            <a class="button button--ghost" href="/pages/calendar/index.html">Ver calendário</a>
+          </div>
+          <div id="recent-tasks-root"></div>
+        </section>
+      </div>
+    </main>
+
+    <script type="module" src="../../scripts/home.js"></script>
+  </body>
+</html>
